@@ -1,0 +1,17 @@
+transaction_id,account_id,transaction_amount,detection_rule,risk_category,reason
+T0003,A002,150000,R01,High,Transaction amount exceeds INR 100000
+T0018,A005,175000,R01,High,Transaction amount exceeds INR 100000
+T0006,A001,500,R03,High,More than 10 transactions in one day
+T0007,A001,550,R03,High,More than 10 transactions in one day
+T0008,A001,600,R03,High,More than 10 transactions in one day
+T0009,A001,650,R03,High,More than 10 transactions in one day
+T0010,A001,700,R03,High,More than 10 transactions in one day
+T0011,A001,750,R03,High,More than 10 transactions in one day
+T0012,A001,800,R03,High,More than 10 transactions in one day
+T0013,A001,850,R03,High,More than 10 transactions in one day
+T0014,A001,900,R03,High,More than 10 transactions in one day
+T0015,A001,950,R03,High,More than 10 transactions in one day
+T0016,A001,1000,R03,High,More than 10 transactions in one day
+T0017,A001,1050,R03,High,More than 10 transactions in one day
+T0019,A003,3000,R06,High,Transaction linked to inactive or blocked account
+T0020,A004,4500,R06,High,Transaction linked to inactive or blocked account

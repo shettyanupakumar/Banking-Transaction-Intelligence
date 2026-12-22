@@ -1,0 +1,6 @@
+customer_id,customer_name,email,phone_number,city,state,registration_date
+C001,Aarav Sharma,aarav@example.com,9000000001,Bengaluru,Karnataka,2023-01-15
+C002,Diya Rao,diya@example.com,9000000002,Mysuru,Karnataka,2022-06-10
+C003,Kabir Nair,kabir@example.com,9000000003,Chennai,Tamil Nadu,2021-09-22
+C004,Meera Iyer,meera@example.com,9000000004,Hyderabad,Telangana,2024-02-05
+C005,Ishaan Das,ishaan@example.com,9000000005,Pune,Maharashtra,2020-11-30

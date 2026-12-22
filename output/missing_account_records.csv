@@ -1,0 +1,2 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,transaction_timestamp
+T9002,A999,2026-12-22,09:10:00,Debit,800,UPI,Unknown Account,Bengaluru,Success,2026-12-22 09:10:00

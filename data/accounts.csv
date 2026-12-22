@@ -1,0 +1,7 @@
+account_id,customer_id,account_type,branch_name,account_open_date,account_status,available_balance
+A001,C001,Savings,MG Road,2023-02-01,Active,85000
+A002,C002,Current,Indiranagar,2022-07-01,Active,210000
+A003,C003,Savings,Chennai Central,2021-10-01,Inactive,45000
+A004,C004,Savings,Hyderabad Main,2024-03-01,Blocked,12000
+A005,C005,Current,Pune Camp,2020-12-15,Active,320000
+A006,C001,Savings,MG Road,2024-01-10,Active,60000

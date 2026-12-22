@@ -1,0 +1,5 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,transaction_timestamp,record_class,issue_reason
+T9003,A002,2026-12-22,09:15:00,Debit,-500,UPI,Possible Reversal,Bengaluru,Success,2026-12-22 09:15:00,invalid,Invalid amount; 
+T9005,A006,2026-12-22,10:00:00,Transfer,1000,UPI,Invalid Type Demo,Bengaluru,Success,2026-12-22 10:00:00,invalid,Invalid transaction type; 
+T9006,A006,2026-12-22,10:10:00,Debit,1000,CASH,Invalid Mode Demo,Bengaluru,Success,2026-12-22 10:10:00,invalid,Invalid transaction mode; 
+T9007,A006,2026-12-22,10:20:00,Debit,1000,UPI,Invalid Status Demo,Bengaluru,Unknown,2026-12-22 10:20:00,invalid,Invalid transaction status; 

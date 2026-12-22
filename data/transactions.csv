@@ -1,0 +1,32 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status
+T0001,A001,2026-12-20,09:10:00,Debit,1200,UPI,Cafe,Bengaluru,Success
+T0002,A001,2026-12-20,11:20:00,Credit,5000,NEFT,Salary,Bengaluru,Success
+T0003,A002,2026-12-20,10:15:00,Debit,150000,IMPS,Electronics,Bengaluru,Success
+T0004,A005,2026-12-20,12:30:00,Debit,8000,Card,Retail Shop,Pune,Success
+T0005,A006,2026-12-20,14:00:00,Credit,25000,NEFT,Transfer,Bengaluru,Success
+T0006,A001,2026-12-21,09:00:00,Debit,500,UPI,Daily Merchant,Bengaluru,Success
+T0007,A001,2026-12-21,09:08:00,Debit,550,UPI,Daily Merchant,Bengaluru,Success
+T0008,A001,2026-12-21,09:16:00,Debit,600,UPI,Daily Merchant,Bengaluru,Success
+T0009,A001,2026-12-21,09:24:00,Debit,650,UPI,Daily Merchant,Bengaluru,Success
+T0010,A001,2026-12-21,09:32:00,Debit,700,UPI,Daily Merchant,Bengaluru,Success
+T0011,A001,2026-12-21,09:40:00,Debit,750,UPI,Daily Merchant,Bengaluru,Success
+T0012,A001,2026-12-21,10:00:00,Debit,800,UPI,Daily Merchant,Bengaluru,Success
+T0013,A001,2026-12-21,10:08:00,Debit,850,UPI,Daily Merchant,Bengaluru,Success
+T0014,A001,2026-12-21,10:16:00,Debit,900,UPI,Daily Merchant,Bengaluru,Success
+T0015,A001,2026-12-21,10:24:00,Debit,950,UPI,Daily Merchant,Bengaluru,Success
+T0016,A001,2026-12-21,10:32:00,Debit,1000,UPI,Daily Merchant,Bengaluru,Success
+T0017,A001,2026-12-21,10:40:00,Debit,1050,UPI,Daily Merchant,Bengaluru,Success
+T0018,A005,2026-12-21,16:45:00,Debit,175000,NEFT,Property Services,Pune,Success
+T0019,A003,2026-12-21,17:10:00,Debit,3000,ATM,ATM Withdrawal,Chennai,Success
+T0020,A004,2026-12-21,17:30:00,Debit,4500,UPI,Online Merchant,Hyderabad,Success
+T0021,A002,2026-12-21,18:00:00,Debit,2200,UPI,Utility Bill,Bengaluru,Failed
+T0022,A002,2026-12-21,18:05:00,Debit,2200,UPI,Utility Bill,Bengaluru,Success
+T0023,A006,2026-12-21,19:00:00,Debit,900,Card,Demo Shop,Bengaluru,Pending
+T9001,A001,2026-12-22,09:00:00,Debit,1200,UPI,Duplicate Demo,Bengaluru,Success
+T9001,A001,2026-12-22,09:00:00,Debit,1200,UPI,Duplicate Demo,Bengaluru,Success
+T9002,A999,2026-12-22,09:10:00,Debit,800,UPI,Unknown Account,Bengaluru,Success
+T9003,A002,2026-12-22,09:15:00,Debit,-500,UPI,Possible Reversal,Bengaluru,Success
+T9004,A005,not-a-date,25:90:00,Debit,700,Card,Bad Date Demo,Pune,Success
+T9005,A006,2026-12-22,10:00:00,Transfer,1000,UPI,Invalid Type Demo,Bengaluru,Success
+T9006,A006,2026-12-22,10:10:00,Debit,1000,Cash,Invalid Mode Demo,Bengaluru,Success
+T9007,A006,2026-12-22,10:20:00,Debit,1000,UPI,Invalid Status Demo,Bengaluru,Unknown

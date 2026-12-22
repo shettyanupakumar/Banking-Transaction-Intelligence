@@ -1,0 +1,2 @@
+transaction_id,account_id,transaction_date,transaction_time,transaction_type,transaction_amount,transaction_mode,merchant_name,transaction_location,transaction_status,transaction_timestamp,record_class,issue_reason
+T9004,A005,,,Debit,700,CARD,Bad Date Demo,Pune,Success,,incomplete,Missing required information; 

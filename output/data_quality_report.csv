@@ -1,0 +1,8 @@
+Metric,Count
+Total Source Transactions,31
+Valid Records,24
+Invalid Records,4
+Incomplete Records,1
+Exact Duplicate Records,1
+Conflicting Duplicate Records,0
+Missing Account References,1
